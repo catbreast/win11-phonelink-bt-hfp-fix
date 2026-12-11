@@ -1,0 +1,10 @@
+# Trace captures & decoded XML dumps
+*.etl
+*.evtx
+*.xml
+*.dmp
+*.log
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
